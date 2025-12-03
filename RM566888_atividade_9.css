@@ -1,0 +1,78 @@
+#logo {
+    font-family: var(--font-family);
+    font-size: 25px;
+    color: var(--color-1);
+    transition: var(--transition);
+}
+
+#logo:hover {
+    color: var(--color-2);
+}
+
+:root {
+    --color-1: #a0a3d2;
+    --color-2: #87b0cc;
+    --color-3: #3f4e76;
+    --color-4: #DBDBDB;
+    --transition: .4s;
+    --font-family: "Tiny5", sans-serif;
+    --font-family-2: "Roboto", sans-serif;
+}
+
+.btn {
+    background-color: #a0a3d2;
+    color: #fff;
+    border: none;
+    margin: 10px;
+    font-family: var(--font-family-2);
+}
+
+.btn:hover {
+    background-color: var(--color-2);
+    color: #fff;
+    transition: var(--transition);
+}
+
+.my-title,
+h4 {
+    margin-right: 20px;
+    font-family: var(--font-family-2);
+}
+
+.my-title,
+p {
+    color: var(--color-3);
+    font-weight: 600;
+    margin: 20px;
+    font-family: var(--font-family-2);
+    text-align: center;
+}
+
+
+.card {
+    font-family: var(--font-family-2);
+    background-color: var(--color-4);
+    border: none;
+    transition: var(--transition);
+    margin: 20px;
+}
+
+.card:hover {
+
+    color: var(--color-2);
+    transform: scale(1.1)
+}
+
+.card-title {
+    color: var(--color-3);
+}
+
+.bg-dark {
+    width: 100%;
+}
+
+#footer {
+    background-color: none;
+    text-align: right;
+    padding-top: 70px;
+}
